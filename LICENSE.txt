@@ -1,0 +1,10 @@
+LICENSE
+
+Copyright (c) 2026 Aryanmouli Cherupalli. All rights reserved.
+
+No redistribution license: This skill pack is sold for the buyer's personal use only.
+You may not redistribute, resell, share, publish, or upload this pack or any skill in it,
+in whole or in part, to any other person, site, repository, or service, except for your
+own private use on your own accounts and devices.
+
+Author: Aryanmouli Cherupalli
